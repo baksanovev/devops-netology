@@ -1,0 +1,6 @@
+# Local files
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
