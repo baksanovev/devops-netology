@@ -13,3 +13,5 @@
 - файлы переменных `*.tfvars`;
 - override-файлы;
 - локальные конфигурации Terraform.
+
+Fix branch test line
